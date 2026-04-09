@@ -1,0 +1,55 @@
+[2025-04-11 03:44:56] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 03:44:56] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 03:45:06] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: mkdir /var/www/html/so/prueba 
+[2025-04-11 03:45:06] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: mkdir /var/www/html/so/prueba 
+[2025-04-11 03:45:08] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 03:45:08] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 03:45:13] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: Barbie] Directorio cambiado a: /var/www/html/so/prueba/ 
+[2025-04-11 03:45:17] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: pwd  
+[2025-04-11 03:45:17] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: pwd  
+[2025-04-11 03:45:21] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/prueba/ 
+[2025-04-11 03:45:21] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/prueba/ 
+[2025-04-11 03:45:25] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: mkdir /var/www/html/so/prueba/prueba 
+[2025-04-11 03:45:25] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: mkdir /var/www/html/so/prueba/prueba 
+[2025-04-11 03:52:20] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: pwd  
+[2025-04-11 03:52:20] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: pwd  
+[2025-04-11 03:52:27] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: Barbie] Directorio cambiado a: /var/www/html/so/ 
+[2025-04-11 03:52:29] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 03:52:29] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 03:52:43] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: sudo rm -rf prueba 
+[2025-04-11 03:53:02] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: pwd  
+[2025-04-11 03:53:02] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: pwd  
+[2025-04-11 03:53:03] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 03:53:03] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 04:09:55] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Mario] Ejecutando: pwd  
+[2025-04-11 04:09:55] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado exitosamente: pwd  
+[2025-04-11 04:09:56] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Mario] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 04:09:56] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 04:10:05] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: Mario] Directorio cambiado a: /var/www/html/so/wordpress/ 
+[2025-04-11 04:10:30] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Mario] Ejecutando: ps aux 
+[2025-04-11 04:10:30] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado exitosamente: ps aux 
+[2025-04-11 04:11:49] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Mario] Ejecutando: ls /var/www/html/so/wordpress/ 
+[2025-04-11 04:11:49] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado exitosamente: ls /var/www/html/so/wordpress/ 
+[2025-04-11 04:11:53] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Mario] Ejecutando: pwd  
+[2025-04-11 04:11:53] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado exitosamente: pwd  
+[2025-04-11 04:11:56] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: Mario] Directorio cambiado a: /var/www/html/so/ 
+[2025-04-11 13:31:02] [DEBUG] [COMANDO_EJECUTANDO] [IP: 189.204.231.183] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 13:31:02] [DEBUG] [COMANDO_EXITOSO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 13:31:15] [DEBUG] [COMANDO_CD] [IP: 189.204.231.183] [Usuario: Barbie] Directorio cambiado a: /var/www/html/so/proyecto-terminal/ 
+[2025-04-11 13:31:22] [DEBUG] [COMANDO_EJECUTANDO] [IP: 189.204.231.183] [Usuario: Barbie] Ejecutando: pwd  
+[2025-04-11 13:31:22] [DEBUG] [COMANDO_EXITOSO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado exitosamente: pwd  
+[2025-04-11 13:31:29] [DEBUG] [COMANDO_CD] [IP: 189.204.231.183] [Usuario: Barbie] Directorio cambiado a: /var/www/html/so/ 
+[2025-04-11 20:20:16] [DEBUG] [COMANDO_EJECUTANDO] [IP: 207.249.136.2] [Usuario: Mario] Ejecutando: ls /var/www/html/so/ 
+[2025-04-11 20:20:16] [DEBUG] [COMANDO_EXITOSO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-11 20:21:04] [DEBUG] [COMANDO_CD] [IP: 207.249.136.2] [Usuario: Mario] Directorio cambiado a: /var/www/html/so/comandos/ 
+[2025-04-11 20:21:12] [DEBUG] [COMANDO_EJECUTANDO] [IP: 207.249.136.2] [Usuario: Mario] Ejecutando: ls /var/www/html/so/comandos/ 
+[2025-04-11 20:21:12] [DEBUG] [COMANDO_EXITOSO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado exitosamente: ls /var/www/html/so/comandos/ 
+[2025-04-11 20:21:26] [DEBUG] [COMANDO_CD] [IP: 207.249.136.2] [Usuario: Mario] Directorio cambiado a: /var/www/html/so/comandos/terminal/ 
+[2025-04-11 20:21:33] [DEBUG] [COMANDO_EJECUTANDO] [IP: 207.249.136.2] [Usuario: Mario] Ejecutando: ls /var/www/html/so/comandos/terminal/ 
+[2025-04-11 20:21:33] [DEBUG] [COMANDO_EXITOSO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado exitosamente: ls /var/www/html/so/comandos/terminal/ 
+[2025-04-11 20:21:51] [DEBUG] [COMANDO_EJECUTANDO] [IP: 207.249.136.2] [Usuario: Mario] Ejecutando: pwd  
+[2025-04-11 20:21:51] [DEBUG] [COMANDO_EXITOSO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado exitosamente: pwd  
+[2025-04-11 20:22:04] [DEBUG] [COMANDO_CD] [IP: 207.249.136.2] [Usuario: Mario] Directorio cambiado a: /var/www/html/so/comandos/ 
+[2025-04-11 20:37:57] [DEBUG] [COMANDO_EJECUTANDO] [IP: 207.249.136.2] [Usuario: Barbie] Ejecutando: pwd  
+[2025-04-11 20:37:57] [DEBUG] [COMANDO_EXITOSO] [IP: 207.249.136.2] [Usuario: Barbie] Comando ejecutado exitosamente: pwd  
+[2025-04-11 20:38:06] [DEBUG] [COMANDO_CD] [IP: 207.249.136.2] [Usuario: Barbie] Directorio cambiado a: /var/www/html/so/ 

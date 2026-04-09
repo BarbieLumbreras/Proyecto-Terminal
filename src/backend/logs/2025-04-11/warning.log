@@ -1,0 +1,17 @@
+[2025-04-11 03:21:19] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:28:16] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:30:58] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:31:00] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:34:14] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:46] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:47] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:48] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:49] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:52] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:53] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 03:42:54] [WARNING] [SOLICITUD_INVALIDA] [IP: 187.136.2.185] [Usuario: Barbie] Solicitud de ejecución de comando inválida 
+[2025-04-11 04:11:46] [WARNING] [COMANDO_NO_PERMITIDO] [IP: 187.136.2.185] [Usuario: Mario] Intento de ejecutar comando no permitido: vbei 
+[2025-04-11 04:11:47] [WARNING] [COMANDO_NO_PERMITIDO] [IP: 187.136.2.185] [Usuario: Mario] Intento de ejecutar comando no permitido: srv 
+[2025-04-11 20:20:45] [WARNING] [COMANDO_CD_ERROR] [IP: 207.249.136.2] [Usuario: Mario] Error al cambiar directorio: comando - No encontrado 
+[2025-04-11 20:37:52] [WARNING] [COMANDO_NO_PERMITIDO] [IP: 207.249.136.2] [Usuario: Barbie] Intento de ejecutar comando no permitido: PWD 
+[2025-04-11 20:37:55] [WARNING] [COMANDO_NO_PERMITIDO] [IP: 207.249.136.2] [Usuario: Barbie] Intento de ejecutar comando no permitido: pw 

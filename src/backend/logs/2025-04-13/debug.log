@@ -1,0 +1,2 @@
+[2025-04-13 02:02:54] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: Barbie] Ejecutando: ls /var/www/html/so/ 
+[2025-04-13 02:02:54] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado exitosamente: ls /var/www/html/so/ 

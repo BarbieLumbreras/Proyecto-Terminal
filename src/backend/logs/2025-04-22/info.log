@@ -1,0 +1,16 @@
+[2025-04-22 01:42:49] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:47:18] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: LS Datos adicionales: {"comando_completo":"LS","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:47:20] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:53:39] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:53:53] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd proyecto-terminal","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:54:02] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:54:32] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd proyecto-terminal","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:54:36] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: mkdir Datos adicionales: {"comando_completo":"mkdir prueba","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:54:40] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:56:10] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:56:24] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:56:27] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:56:40] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd proyecto-terminal","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-22 01:56:54] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: mkdir Datos adicionales: {"comando_completo":"mkdir prueba","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:56:56] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-22 01:57:06] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado: df Datos adicionales: {"comando_completo":"df -h","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}

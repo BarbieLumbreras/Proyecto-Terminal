@@ -1,0 +1,23 @@
+[2025-04-22 01:47:20] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/ 
+[2025-04-22 01:47:20] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-22 01:53:39] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/ 
+[2025-04-22 01:53:39] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-22 01:53:53] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: admin] Directorio cambiado a: /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:54:02] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: admin] Directorio cambiado a: /var/www/html/so/ 
+[2025-04-22 01:54:32] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: admin] Directorio cambiado a: /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:54:36] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: mkdir /var/www/html/so/proyecto-terminal/prueba 
+[2025-04-22 01:54:36] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: mkdir /var/www/html/so/proyecto-terminal/prueba 
+[2025-04-22 01:54:41] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:54:41] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:56:10] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:56:10] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:56:24] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: admin] Directorio cambiado a: /var/www/html/so/ 
+[2025-04-22 01:56:27] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/ 
+[2025-04-22 01:56:27] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/ 
+[2025-04-22 01:56:40] [DEBUG] [COMANDO_CD] [IP: 187.136.2.185] [Usuario: admin] Directorio cambiado a: /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:56:54] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: mkdir /var/www/html/so/proyecto-terminal/prueba 
+[2025-04-22 01:56:54] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: mkdir /var/www/html/so/proyecto-terminal/prueba 
+[2025-04-22 01:56:56] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:56:57] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: ls /var/www/html/so/proyecto-terminal/ 
+[2025-04-22 01:57:06] [DEBUG] [COMANDO_EJECUTANDO] [IP: 187.136.2.185] [Usuario: admin] Ejecutando: df -h 
+[2025-04-22 01:57:06] [DEBUG] [COMANDO_EXITOSO] [IP: 187.136.2.185] [Usuario: admin] Comando ejecutado exitosamente: df -h 

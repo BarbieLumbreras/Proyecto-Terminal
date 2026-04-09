@@ -1,0 +1,17 @@
+[2025-04-15 03:48:06] [ERROR] [COMANDO_ERROR] [IP: 189.218.4.87] [Usuario: user] Error al ejecutar (chmod 755 archivo.txt): chmod: cannot access 'archivo.txt': No such file or directory
+ 
+[2025-04-15 03:53:55] [ERROR] [COMANDO_ERROR] [IP: 187.136.2.185] [Usuario: user] Error al ejecutar (chmod 755 archivo.txt): chmod: cannot access 'archivo.txt': No such file or directory
+ 
+[2025-04-15 03:54:18] [ERROR] [COMANDO_ERROR] [IP: 187.136.2.185] [Usuario: user] Error al ejecutar (chmod ): chmod: missing operand
+Try 'chmod --help' for more information.
+ 
+[2025-04-15 04:24:30] [ERROR] [COMANDO_ERROR] [IP: 187.136.64.204] [Usuario: user] Error al ejecutar (nano archivo.txt): Too many errors from stdin
+ 
+[2025-04-15 04:25:25] [ERROR] [COMANDO_ERROR] [IP: 187.136.64.204] [Usuario: user] Error al ejecutar (nano archivo.txt): Too many errors from stdin
+ 
+[2025-04-15 04:25:53] [ERROR] [COMANDO_ERROR] [IP: 187.136.2.185] [Usuario: Barbie] Error al ejecutar (nano archivo.txt): Too many errors from stdin
+ 
+[2025-04-15 04:39:28] [ERROR] [COMANDO_ERROR] [IP: 187.136.64.204] [Usuario: user] Error al ejecutar (nano hola.txt): Too many errors from stdin
+ 
+[2025-04-15 04:42:26] [ERROR] [COMANDO_ERROR] [IP: 187.136.64.204] [Usuario: user] Error al ejecutar (cat /var/www/html/so/barbie.txt): cat: /var/www/html/so/barbie.txt: No such file or directory
+ 

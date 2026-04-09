@@ -1,0 +1,38 @@
+[2025-04-11 03:44:56] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:45:06] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: mkdir Datos adicionales: {"comando_completo":"mkdir prueba","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:45:08] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:45:13] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd prueba","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:45:17] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/prueba\/"}
+[2025-04-11 03:45:21] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/prueba\/"}
+[2025-04-11 03:45:25] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: mkdir Datos adicionales: {"comando_completo":"mkdir prueba","directorio":"\/var\/www\/html\/so\/prueba\/"}
+[2025-04-11 03:52:20] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/prueba\/"}
+[2025-04-11 03:52:27] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/prueba\/"}
+[2025-04-11 03:52:29] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:52:43] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: sudo Datos adicionales: {"comando_completo":"sudo rm -rf prueba","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:53:02] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 03:53:03] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 04:09:55] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 04:09:56] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 04:10:05] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd wordpress","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 04:10:30] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: ps Datos adicionales: {"comando_completo":"ps aux","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 04:11:46] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: vbei Datos adicionales: {"comando_completo":"vbei","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 04:11:47] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: srv Datos adicionales: {"comando_completo":"srv","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 04:11:49] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 04:11:53] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 04:11:56] [INFO] [COMANDO] [IP: 187.136.2.185] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/wordpress\/"}
+[2025-04-11 13:31:02] [INFO] [COMANDO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 13:31:15] [INFO] [COMANDO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd proyecto-terminal","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 13:31:22] [INFO] [COMANDO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-11 13:31:29] [INFO] [COMANDO] [IP: 189.204.231.183] [Usuario: Barbie] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/proyecto-terminal\/"}
+[2025-04-11 20:20:16] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:20:45] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd comando","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:21:04] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd comandos","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:21:12] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls","directorio":"\/var\/www\/html\/so\/comandos\/"}
+[2025-04-11 20:21:26] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd terminal","directorio":"\/var\/www\/html\/so\/comandos\/"}
+[2025-04-11 20:21:33] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: ls Datos adicionales: {"comando_completo":"ls ","directorio":"\/var\/www\/html\/so\/comandos\/terminal\/"}
+[2025-04-11 20:21:51] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/comandos\/terminal\/"}
+[2025-04-11 20:22:04] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Mario] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ..","directorio":"\/var\/www\/html\/so\/comandos\/terminal\/"}
+[2025-04-11 20:37:52] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Barbie] Comando ejecutado: PWD Datos adicionales: {"comando_completo":"PWD","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:37:55] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Barbie] Comando ejecutado: pw Datos adicionales: {"comando_completo":"pw","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:37:57] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Barbie] Comando ejecutado: pwd Datos adicionales: {"comando_completo":"pwd","directorio":"\/var\/www\/html\/so\/"}
+[2025-04-11 20:38:06] [INFO] [COMANDO] [IP: 207.249.136.2] [Usuario: Barbie] Comando ejecutado: cd Datos adicionales: {"comando_completo":"cd ~","directorio":"\/var\/www\/html\/so\/"}
